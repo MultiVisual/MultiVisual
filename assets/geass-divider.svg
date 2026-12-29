@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" fill="none">
+  <defs>
+    <linearGradient id="crimsonLeft" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E60039" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#E60039" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FF1744" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="crimsonRight" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FF1744" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#E60039" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#E60039" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#C89D00"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle outer gold hairlines -->
+  <line x1="60" y1="14" x2="392" y2="14" stroke="url(#crimsonLeft)" stroke-width="1.6"/>
+  <line x1="508" y1="14" x2="840" y2="14" stroke="url(#crimsonRight)" stroke-width="1.6"/>
+  <line x1="180" y1="10" x2="405" y2="10" stroke="#FFD700" stroke-opacity="0.22" stroke-width="0.7"/>
+  <line x1="495" y1="10" x2="720" y2="10" stroke="#FFD700" stroke-opacity="0.22" stroke-width="0.7"/>
+  <line x1="180" y1="18" x2="405" y2="18" stroke="#FFD700" stroke-opacity="0.22" stroke-width="0.7"/>
+  <line x1="495" y1="18" x2="720" y2="18" stroke="#FFD700" stroke-opacity="0.22" stroke-width="0.7"/>
+
+  <!-- Small flanking diamonds -->
+  <polygon points="396,14 401,10.5 406,14 401,17.5" fill="url(#goldAccent)" opacity="0.85"/>
+  <polygon points="494,14 499,10.5 504,14 499,17.5" fill="url(#goldAccent)" opacity="0.85"/>
+
+  <!-- Center stylized Geass wing sigil -->
+  <g filter="url(#glow)" transform="translate(450, 14)">
+    <!-- Left wing -->
+    <path d="M -3,3 C -12,-2 -24,-9 -36,-9 C -26,-3 -20,1 -11,4 C -18,4 -25,4 -30,2 C -22,7 -12,9 -3,6 Z" fill="#FF1744"/>
+    <!-- Right wing -->
+    <path d="M 3,3 C 12,-2 24,-9 36,-9 C 26,-3 20,1 11,4 C 18,4 25,4 30,2 C 22,7 12,9 3,6 Z" fill="#FF1744"/>
+    <!-- Upper chevron -->
+    <path d="M 0,-11 L 9,-1 L 4,-1 L 0,-5.5 L -4,-1 L -9,-1 Z" fill="#E60039"/>
+    <!-- Center gold diamond -->
+    <polygon points="0,-3 5,2 0,8 -5,2" fill="url(#goldAccent)"/>
+    <polygon points="0,-0.5 2,2 0,4.8 -2,2" fill="#0D1117"/>
+  </g>
+</svg>
