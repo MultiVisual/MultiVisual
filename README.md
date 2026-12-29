@@ -53,12 +53,21 @@ Every project is a chess piece positioned on the board — engineered for crisp 
 <a id="contract"></a>
 ## 👁️ The Geass Contract — Core Principles
 
-```text
-  [01] LIQUID GLASS UI     ──►  Rim-lit blur, optical centering & 15+ unified color palettes
-  [02] CLEAN DETACH        ──►  Zero game files altered; every hook & setting reverts cleanly
-  [03] ZERO BLOAT          ──►  Native Windows compilers, zero unnecessary runtime frameworks
-  [04] TACTICAL CLARITY    ──►  Built-in offline preview & test harnesses before touching a game
-```
+<table>
+<tr>
+<td width="62%" valign="middle">
+
+- **`[01]` LIQUID GLASS UI** — Rim-lit blur, optical centering & 15+ unified color palettes.
+- **`[02]` CLEAN DETACH** — Zero game files altered; every hook & setting reverts cleanly.
+- **`[03]` ZERO BLOAT** — Native Windows compilers, zero unnecessary runtime frameworks.
+- **`[04]` TACTICAL CLARITY** — Built-in offline preview & test harnesses before touching a game.
+
+</td>
+<td width="38%" align="center" valign="middle">
+  <img src="assets/geass-art.jpg" width="280" alt="Lelouch &amp; C.C. — Code Geass" />
+</td>
+</tr>
+</table>
 
 <img src="assets/geass-divider.svg" alt="Geass Divider" width="100%" />
 
