@@ -5,6 +5,7 @@
   <a href="README.md"><img src="https://img.shields.io/badge/lang-English-0D1117?style=flat-square" alt="English" /></a>
   <a href="README.uk.md"><img src="https://img.shields.io/badge/lang-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-E60039?style=flat-square" alt="Українська" /></a>
   <a href="README.ru.md"><img src="https://img.shields.io/badge/lang-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0D1117?style=flat-square" alt="Русский" /></a>
+  <a href="https://discord.gg/PhByFpv6pc"><img src="https://img.shields.io/badge/DISCORD-%D0%A1%D0%95%D0%A0%D0%92%D0%95%D0%A0_%D0%9E%D0%A0%D0%94%D0%95%D0%9D%D0%A3-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 <!-- Власний банер у стилі Code Geass -->
@@ -109,6 +110,14 @@
 
 <img height="168" src="https://github-readme-stats.vercel.app/api?username=MultiVisual&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF1744&icon_color=FFD700&text_color=E6EDF3&ring_color=E60039&include_all_commits=true" alt="Статистика MultiVisual" />
 <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MultiVisual&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3&langs_count=6" alt="Мови програмування" />
+
+</div>
+
+<br />
+
+<div align="center">
+
+<a href="https://discord.gg/PhByFpv6pc"><img src="https://img.shields.io/badge/DISCORD-%D0%A1%D0%95%D0%A0%D0%92%D0%95%D0%A0_%D0%9E%D0%A0%D0%94%D0%95%D0%9D%D0%A3-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 </div>
 

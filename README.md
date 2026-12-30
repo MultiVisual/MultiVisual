@@ -5,6 +5,7 @@
   <a href="README.md"><img src="https://img.shields.io/badge/lang-English-E60039?style=flat-square" alt="English" /></a>
   <a href="README.uk.md"><img src="https://img.shields.io/badge/lang-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-0D1117?style=flat-square" alt="Українська" /></a>
   <a href="README.ru.md"><img src="https://img.shields.io/badge/lang-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0D1117?style=flat-square" alt="Русский" /></a>
+  <a href="https://discord.gg/PhByFpv6pc"><img src="https://img.shields.io/badge/DISCORD-JOIN_THE_ORDER-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 <!-- Custom Code Geass Hero Banner -->
@@ -109,6 +110,14 @@ Every project is a chess piece positioned on the board — engineered for crisp 
 
 <img height="168" src="https://github-readme-stats.vercel.app/api?username=MultiVisual&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF1744&icon_color=FFD700&text_color=E6EDF3&ring_color=E60039&include_all_commits=true" alt="MultiVisual GitHub Stats" />
 <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MultiVisual&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF1744&text_color=E6EDF3&langs_count=6" alt="Top Languages" />
+
+</div>
+
+<br />
+
+<div align="center">
+
+<a href="https://discord.gg/PhByFpv6pc"><img src="https://img.shields.io/badge/DISCORD-JOIN_THE_ORDER-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 </div>
 
