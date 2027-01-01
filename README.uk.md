@@ -40,14 +40,15 @@
 
 | Фігура | Назва | Поле бою (Гра / Призначення) | Стек | Реліз | Статус |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| **♛** | **[Ari Visual](https://github.com/MultiVisual/ari-visual)** | GTA SA Multiplayer (Arizona RP) — скіни, 3D-улюбленці, шейдери, сніг, HUD та синхронізація з друзями | `C# 5` • `D3D9` • `HLSL` | `v2.0.2` | Активний |
-| **♞** | **[Dota VisuAsist](https://github.com/MultiVisual/dota-visuasist)** | Dota 2 — помічник драфту без інжекцій, сканування екрану, прозорий оверлей і таймери | `Rust` • `Tauri 2` • `Svelte 5` | `v1.0.1` | Активний |
-| **♜** | **[Rera Visual](https://github.com/MultiVisual/ReraVisual)** | Terraria 1.4.6.2 — власне небо, зимовий режим, редактор персонажа та підсвітка | `C#` • `.NET 4.8` • `D3D9` | `v1.0.0` | Активний |
-| **♝** | **[SOTF Visual](https://github.com/MultiVisual/sotf-visual)** | Sons Of The Forest — пресети FPS, 2-хв автотест, очищення сцени, мітки та блокнот | `C++17` • `D3D11` • `IL2CPP` | `v3.2` | Активний |
+| **♛** | **[Ari Visual](https://github.com/MultiVisual/ari-visual)** | GTA SA Multiplayer (Arizona RP) — 3D-аксесуари, скіни, 3D-улюбленці, шейдери, HUD та синхронізація | `C# 5` • `D3D9` • `HLSL` | `v2.1.1` | Приватний |
+| **♞** | **[Dota VisuAsist](https://github.com/MultiVisual/dota-visuasist)** | Dota 2 — помічник драфту без інжекцій, сканування екрану, прозорий оверлей і таймери | `Rust` • `Tauri 2` • `Svelte 5` | `v1.0.1` | Alpha ⚠️ |
+| **♜** | **[Rera Visual](https://github.com/MultiVisual/ReraVisual)** | Terraria 1.4.6.2 — один exe, власне небо, зимовий режим, редактор персонажа та підсвітка | `C#` • `.NET 4.8` • `D3D9` | `v1.1.0` | Активний |
+| **♝** | **[SOTF Visual](https://github.com/MultiVisual/sotf-visual)** | Sons Of The Forest — один exe, пресети FPS, автотест, очищення сцени, мітки та блокнот | `C++17` • `D3D11` • `IL2CPP` | `v3.3` | Активний |
+| **🛸** | **[Among Visual](https://github.com/MultiVisual/among-visual)** | Among Us — скіни Pudge і SF, косметика, сніг, вайби та синхронізація образів у лобі | `C++17` • `D3D11` • `IL2CPP` | `v1.0.0` | Активний |
 | **♟** | **[MultiVisuals Base](https://github.com/MultiVisual/visual-base)** | База на два стеки (`cpp-layered` і `csharp-d3d9`), HLSL-шейдери та генератор проєктів | `C++17` • `C# 5` • `HLSL` | Шаблон | Ядро |
 
 > [!NOTE]
-> Частина репозиторіїв наразі **приватна** — динамічні бейджі релізів і статистика оновляться автоматично, щойно їх буде відкрито.
+> Усі репозиторії **відкриті**, крім **`ari-visual`** (наразі приватний). **`dota-visuasist`** перебуває у ранній **Alpha** та може містити баги.
 
 <img src="assets/geass-divider.svg" alt="Geass Divider" width="100%" />
 
