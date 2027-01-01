@@ -44,7 +44,7 @@ Every project is a chess piece positioned on the board — engineered for crisp 
 | **♞** | **[Dota VisuAsist](https://github.com/MultiVisual/dota-visuasist)** | Dota 2 — zero-injection draft advisor, screen scan, click-through overlay & timers | `Rust` • `Tauri 2` • `Svelte 5` | `v1.0.1` | Alpha ⚠️ |
 | **♜** | **[Rera Visual](https://github.com/MultiVisual/ReraVisual)** | Terraria 1.4.6.2 — single exe, custom sky, winter mode, character editor & tracking | `C#` • `.NET 4.8` • `D3D9` | `v1.1.0` | Active |
 | **♝** | **[SOTF Visual](https://github.com/MultiVisual/sotf-visual)** | Sons Of The Forest — single exe, FPS presets, auto-tune, declutter, markers & notepad | `C++17` • `D3D11` • `IL2CPP` | `v3.3` | Active |
-| **🛸** | **[Among Visual](https://github.com/MultiVisual/among-visual)** | Among Us — Pudge & SF skins, cosmetics, snow, vibes & lobby look sync | `C++17` • `D3D11` • `IL2CPP` | `v1.0.0` | Active |
+| **🛸** | **[Among Visual](https://github.com/MultiVisual/among-visual)** | Among Us — single exe, 7 custom skins, cutscenes, cosmetics, snow & lobby sync | `C++17` • `D3D11` • `IL2CPP` | `v1.1.0` | Active |
 | **♟** | **[MultiVisuals Base](https://github.com/MultiVisual/visual-base)** | Dual-stack framework (`cpp-layered` & `csharp-d3d9`), HLSL shaders & scaffolder | `C++17` • `C# 5` • `HLSL` | Template | Core |
 
 > [!NOTE]

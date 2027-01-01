@@ -44,7 +44,7 @@
 | **♞** | **[Dota VisuAsist](https://github.com/MultiVisual/dota-visuasist)** | Dota 2 — помощник драфта без инъекций, сканирование экрана, прозрачный оверлей и таймеры | `Rust` • `Tauri 2` • `Svelte 5` | `v1.0.1` | Alpha ⚠️ |
 | **♜** | **[Rera Visual](https://github.com/MultiVisual/ReraVisual)** | Terraria 1.4.6.2 — один exe, своё небо, зимний режим, редактор персонажа и подсветка | `C#` • `.NET 4.8` • `D3D9` | `v1.1.0` | Активен |
 | **♝** | **[SOTF Visual](https://github.com/MultiVisual/sotf-visual)** | Sons Of The Forest — один exe, пресеты FPS, автотест, очистка сцены, метки и блокнот | `C++17` • `D3D11` • `IL2CPP` | `v3.3` | Активен |
-| **🛸** | **[Among Visual](https://github.com/MultiVisual/among-visual)** | Among Us — скины Pudge и SF, косметика, снег, вайбы и синхронизация образов в лобби | `C++17` • `D3D11` • `IL2CPP` | `v1.0.0` | Активен |
+| **🛸** | **[Among Visual](https://github.com/MultiVisual/among-visual)** | Among Us — один exe, 7 скинов, катсцены, косметика, снег и синхронизация в лобби | `C++17` • `D3D11` • `IL2CPP` | `v1.1.0` | Активен |
 | **♟** | **[MultiVisuals Base](https://github.com/MultiVisual/visual-base)** | База на два стека (`cpp-layered` и `csharp-d3d9`), HLSL-шейдеры и генератор проектов | `C++17` • `C# 5` • `HLSL` | Шаблон | Ядро |
 
 > [!NOTE]
